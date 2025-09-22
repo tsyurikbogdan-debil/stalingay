@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #f8f9fa;
+}
+
+header {
+    background-color: #16263F;
+    padding: 2px 0;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 0;
+    margin: 0;
+  }
+  
+  nav ul li {
+    margin: 10px 15px;
+  }
+  
+  nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+  }
+
+/* Контейнер для портфоліо */
+.portfolio {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 40px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+/* Меню категорій */
+.menu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 200px;
+    text-align: left;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    margin: 5px 0;
+    font-size: 16px;
+}
+
+.menu a:first-child {
+    color: purple;
+    font-weight: bold;
+}
+
+/* Зображення портфоліо */
+.portfolio-images {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    flex: 1;
+}
+
+.portfolio-images img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 0; /* без закруглень */
+}
+
+/* Заголовок і опис */
+h1, h2 {
+    margin: 20px 0 10px;
+    font-weight: bold;
+}
+
+p {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Адаптація для мобільних пристроїв */
+@media (max-width: 768px) {
+    .portfolio {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu {
+        align-items: center;
+        text-align: center;
+    }
+
+    .portfolio-images img {
+        width: 90%;
+    }
+}

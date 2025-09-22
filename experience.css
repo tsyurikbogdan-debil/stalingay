@@ -1,0 +1,133 @@
+/* Загальні стилі */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to right, #e600a5, #6100ff);
+  color: white;
+}
+
+/* Хедер і навігація */
+header {
+  background-color: #16263F;
+  padding: 2px 0;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap; /* Адаптація */
+  padding: 0;
+  margin: 0;
+}
+
+nav ul li {
+  margin: 10px 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* Секція досвіду */
+.experience-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 50px;
+}
+
+.experience-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  flex-wrap: wrap;
+  max-width: 900px;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+}
+
+.left h3 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-right: 10px;
+  color: #fff;
+}
+
+.bar {
+  width: 5px;
+  height: 60px;
+  background-color: white;
+}
+
+.right {
+  max-width: 500px;
+  text-align: left;
+}
+
+.right.full {
+  text-align: right;
+}
+
+.position {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.year {
+  display: block;
+  font-size: 14px;
+  color: #ddd;
+}
+
+/* Адаптація під мобільні пристрої */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  nav ul li {
+    margin: 8px 0;
+  }
+
+  .experience-block {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .left {
+    margin-right: 0;
+    margin-bottom: 15px;
+    justify-content: center;
+  }
+
+  .right,
+  .right.full {
+    text-align: center;
+  }
+}

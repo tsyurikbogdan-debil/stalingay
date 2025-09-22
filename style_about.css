@@ -1,0 +1,74 @@
+header {
+    background-color: #16263F ;
+    padding: 2px 0;
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 11px;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffffff;
+}
+
+.profile {
+    flex: 1;
+    text-align: left;
+}
+.profile img {
+    width: 700px;
+    margin-top: 249px;
+    padding-left: 660px;
+    position: absolute;
+}
+.profile h1 {
+    color: #222;
+    font-size: 28px;
+    padding-top: 43px;
+}
+.profile h2 {
+    color: #6a0dad;
+    font-size: 20px;
+    padding-top: 43px;
+}
+.skills {
+    padding-left: 900px;
+    padding-bottom: 500px;
+    margin-left: 500px;
+}
+.skill {
+    margin-bottom: 15px;
+}
+.skill span {
+    display: absolute;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.bar {
+    height: 8px;
+    background: linear-gradient(to right, #b900f4, #ff0080);
+    border-radius: 5px;
+}
+.contact-info {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding: 190px;
+    background: #ddd;
+    text-align: center;
+}
+.contact-info div {
+    flex: 1;
+}
